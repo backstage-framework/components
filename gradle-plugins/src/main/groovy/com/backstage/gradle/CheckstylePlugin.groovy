@@ -33,10 +33,10 @@ class CheckstylePlugin implements Plugin<Project>
 		project.extensions.configure(CheckstyleExtension, { ext ->
 			ext.ignoreFailures = false
 			ext.maxWarnings = 0
-			ext.toolVersion = "10.25.0"
+			ext.toolVersion = "14.5.0"
 		})
 
-		project.configurations.checkstyle.dependencies.add(project.dependencies.create("com.backstage:checkstyle:1.0.4"))
+		project.configurations.checkstyle.dependencies.add(project.dependencies.create("com.backstage:checkstyle:1.0.5"))
 
 		project.tasks.register("checkstyleApplyConfig").configure {
 			doFirst {
